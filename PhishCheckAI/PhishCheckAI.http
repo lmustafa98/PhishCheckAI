@@ -1,0 +1,9 @@
+﻿@host = http://localhost:5147
+
+POST {{host}}/api/analyze
+Content-Type: application/json
+
+{
+  "channel": "email",
+  "text": "Urgent: verify your account at https://example.test."
+}

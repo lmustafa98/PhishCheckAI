@@ -1,0 +1,9 @@
+.vs/
+.nuget/
+[Bb]in/
+[Oo]bj/
+/publish/
+*.user
+*.suo
+.env
+aws-beanstalk-tools-defaults.json
